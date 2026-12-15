@@ -19,7 +19,7 @@ export default function Wellness() {
           <div data-aos="fade-in" className="lg:w-[76%] ml-auto">
             <ResponsiveImage
               src="/images/wellness-spa.webp"
-              alt="Aurevia Sanctuary Spa interior with carved natural stone walls, soft ivory linen beds and peaceful garden light"
+              alt="LEO Sanctuary Spa interior with carved natural stone walls, soft ivory linen beds and peaceful garden light"
               aspectClass="aspect-[16/9]"
               className="rounded-[4px] border border-[#D9D2C5]"
             />
@@ -32,7 +32,7 @@ export default function Wellness() {
             className="mt-6 lg:mt-0 lg:w-[48%] lg:absolute lg:left-0 lg:top-1/2 lg:-translate-y-1/2 z-10 bg-[#F9F7F2] border border-[#D9D2C5] rounded-[4px] p-7 sm:p-10 lg:p-12 shadow-[0_20px_50px_rgba(16,41,35,0.08)]"
           >
             <p className="font-editorial italic text-[1.125rem] text-[#987443] mb-2">
-              Aurevia Sanctuary Spa
+              LEO Sanctuary Spa
             </p>
 
             <SectionHeading

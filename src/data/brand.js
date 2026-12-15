@@ -1,20 +1,20 @@
 export const BRAND = {
-  name: 'Aurevia Retreats',
-  wordmark: 'AUREVIA',
-  submark: 'RETREATS',
+  name: 'LEO Resorts',
+  wordmark: 'LEO',
+  submark: 'RESORTS',
   tagline: 'Discover the Art of Escape.',
   secondaryStatement: 'Extraordinary stays. Unforgettable moments.',
   utilityLocation: 'Nestled in the serene hills of South India',
   conceptNotice: 'Fictional hospitality concept — demonstration only',
   location: {
-    property: 'Aurevia Retreats',
+    property: 'LEO Resorts',
     region: 'South Indian Hill Region',
     state: 'Tamil Nadu, India',
     note: 'Fictional resort concept',
   },
   contact: {
     phone: '+91 XXXXX XXXXX',
-    email: 'stay@aurevia.example',
+    email: 'stay@leoresorts.example',
     hoursLabel: 'Illustrative Guest Assistance Hours',
     hoursDays: 'Monday–Sunday',
     hoursTime: '8:00 AM – 10:00 PM IST',
@@ -22,9 +22,9 @@ export const BRAND = {
   },
   footerDescription:
     'A fictional luxury hospitality concept celebrating refined living, natural beauty and meaningful travel experiences.',
-  copyright: '© 2026 Aurevia Retreats. Fictional Hospitality Concept.',
+  copyright: '© 2026 LEO Resorts. Fictional Hospitality Concept.',
   disclaimer:
-    'Aurevia Retreats is a fictional hospitality brand created exclusively for website demonstration and portfolio purposes. Images, tariffs, amenities, guest stories and property information are illustrative. No reservations, payments or personal information are processed through this website.',
+    'LEO Resorts is a fictional hospitality brand created exclusively for website demonstration and portfolio purposes. Images, tariffs, amenities, guest stories and property information are illustrative. No reservations, payments or personal information are processed through this website.',
   developer: {
     prefix: 'Crafted By',
     name: 'Legendary One',

@@ -20,7 +20,7 @@ export default function Dining() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12 sm:mb-16">
           <div className="lg:col-span-8">
             <SectionHeading
-              eyebrow="A TASTE OF AUREVIA"
+              eyebrow="A TASTE OF LEO"
               title={'Extraordinary flavours.\nUnforgettable tables.'}
               description="Discover the joy of dining through locally inspired ingredients, contemporary culinary creativity and beautifully considered settings."
             />

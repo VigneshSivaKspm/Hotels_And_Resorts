@@ -25,7 +25,7 @@ export default function FAQ() {
             <SectionHeading
               eyebrow="GOOD TO KNOW"
               title="Before your journey begins."
-              description="Helpful illustrative notes about the Aurevia Retreats hospitality concept, accommodation styles and demonstration-only scope."
+              description="Helpful illustrative notes about the LEO Resorts hospitality concept, accommodation styles and demonstration-only scope."
               aos=""
             />
 

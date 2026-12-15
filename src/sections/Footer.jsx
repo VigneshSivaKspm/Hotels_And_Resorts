@@ -47,7 +47,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-10 pb-14 border-b border-[#F9F7F2]/14">
           {/* Column 01 — Brand Identity */}
           <div className="lg:col-span-4 pr-0 lg:pr-8">
-            <a href="#home" aria-label="Return to top — Aurevia Retreats">
+            <a href="#home" aria-label="Return to top — LEO Resorts">
               <Logo variant="light" />
             </a>
             <p className="mt-4 font-editorial italic text-[1.2rem] text-[#C5A46D]">

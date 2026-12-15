@@ -10,7 +10,7 @@ const PREVIEW_INPUTS = [
   {
     id: 'demo-email',
     label: 'Email Address',
-    placeholder: 'e.g. guest@aurevia.example',
+    placeholder: 'e.g. guest@leoresorts.example',
     span: 'sm:col-span-1',
   },
   { id: 'demo-phone', label: 'Mobile Number', placeholder: '+91 XXXXX XXXXX', span: 'sm:col-span-1' },

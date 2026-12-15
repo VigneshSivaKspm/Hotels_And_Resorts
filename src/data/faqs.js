@@ -9,7 +9,7 @@ export const FAQS = [
     id: 'faq-02',
     question: 'What accommodation options are available?',
     answer:
-      'The Aurevia concept includes Garden Deluxe Rooms, Mountain View Suites, Private Pool Villas and spacious Family Retreat Suites.',
+      'The LEO concept includes Garden Deluxe Rooms, Mountain View Suites, Private Pool Villas and spacious Family Retreat Suites.',
   },
   {
     id: 'faq-03',
@@ -25,7 +25,7 @@ export const FAQS = [
   },
   {
     id: 'faq-05',
-    question: 'Does Aurevia offer spa and wellness experiences?',
+    question: 'Does LEO offer spa and wellness experiences?',
     answer:
       'The fictional property includes a dedicated wellness sanctuary with relaxation rituals, meditation and guided yoga experiences.',
   },
@@ -39,7 +39,7 @@ export const FAQS = [
     id: 'faq-07',
     question: 'Are dietary preferences accommodated?',
     answer:
-      "Aurevia's illustrative dining concept includes vegetarian options and a flexible approach to dietary preferences. Actual dietary and allergy arrangements would require confirmation with a real property.",
+      "LEO's illustrative dining concept includes vegetarian options and a flexible approach to dietary preferences. Actual dietary and allergy arrangements would require confirmation with a real property.",
   },
   {
     id: 'faq-08',
@@ -55,8 +55,8 @@ export const FAQS = [
   },
   {
     id: 'faq-10',
-    question: 'Where is Aurevia Retreats located?',
+    question: 'Where is LEO Resorts located?',
     answer:
-      'Aurevia Retreats is an imagined hospitality brand inspired by the natural hill landscapes of South India. It does not represent a verified physical resort.',
+      'LEO Resorts is an imagined hospitality brand inspired by the natural hill landscapes of South India. It does not represent a verified physical resort.',
   },
 ];

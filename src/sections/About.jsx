@@ -38,7 +38,7 @@ export default function About() {
             <div data-aos="fade-right" className="lg:pr-10">
               <ResponsiveImage
                 src="/images/about-exterior.webp"
-                alt="Contemporary boutique resort pavilion at Aurevia Retreats surrounded by lush South Indian hillside foliage"
+                alt="Contemporary boutique resort pavilion at LEO Resorts surrounded by lush South Indian hillside foliage"
                 aspectClass="aspect-[3/4]"
                 className="rounded-[4px] border border-[#D9D2C5]"
               />
@@ -85,7 +85,7 @@ export default function About() {
 
             <div className="mt-6 space-y-4 text-[0.9375rem] sm:text-[1.0625rem] leading-[1.78] text-[#626B63]">
               <p>
-                At Aurevia Retreats, luxury is found in the moments that matter. The gentle rhythm
+                At LEO Resorts, luxury is found in the moments that matter. The gentle rhythm
                 of nature, the warmth of personalised hospitality and the comfort of beautifully
                 designed spaces come together to create a truly restorative escape.
               </p>

@@ -1,8 +1,8 @@
-# Aurevia Retreats — Visual Asset Attributions
+# LEO Resorts — Visual Asset Attributions
 
 All photographic assets stored locally in `/public/images/` are freely licensed works sourced from Wikimedia Commons (including CC0 / Public Domain and Creative Commons licensed hospitality, architecture, dining, wellness, and South Indian landscape photography) and optimized locally to WebP format for static frontend demonstration.
 
-> **Demonstration Note:** Aurevia Retreats is a fictional luxury hospitality concept created by Legendary One Technologies. Photographs are illustrative and do not represent a real verified resort property.
+> **Demonstration Note:** LEO Resorts is a fictional luxury hospitality concept created by Legendary One Technologies. Photographs are illustrative and do not represent a real verified resort property.
 
 | Asset Path | Dimensions | License | Attribution / Creator | Source |
 | :--- | :--- | :--- | :--- | :--- |

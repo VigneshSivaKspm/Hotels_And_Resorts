@@ -42,7 +42,7 @@ export default function MobileMenu({ isOpen, onClose, activeSection }) {
     >
       {/* Top Bar */}
       <div className="flex items-center justify-between border-b border-[#F9F7F2]/15 pb-5">
-        <a href="#home" onClick={onClose} aria-label="Aurevia Retreats Home">
+        <a href="#home" onClick={onClose} aria-label="LEO Resorts Home">
           <Logo variant="light" />
         </a>
         <button
@@ -58,7 +58,7 @@ export default function MobileMenu({ isOpen, onClose, activeSection }) {
 
       {/* Editorial Menu Links */}
       <nav aria-label="Mobile sections" className="my-auto py-8">
-        <p className="eyebrow-label text-[#C5A46D] mb-6">Explore Aurevia</p>
+        <p className="eyebrow-label text-[#C5A46D] mb-6">Explore LEO</p>
         <ul className="space-y-2">
           {NAV_LINKS.map((link, idx) => {
             const isActive = activeSection === link.id;

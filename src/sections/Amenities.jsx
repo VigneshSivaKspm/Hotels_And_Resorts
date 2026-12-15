@@ -26,7 +26,7 @@ export default function Amenities() {
             <div data-aos="fade-up" data-aos-delay="120" className="mt-9 sm:mt-11">
               <ResponsiveImage
                 src="/images/amenities-pool.webp"
-                alt="Aurevia Retreats infinity swimming pool framed by lush South Indian hillside forest"
+                alt="LEO Resorts infinity swimming pool framed by lush South Indian hillside forest"
                 aspectClass="aspect-[3/4]"
                 className="rounded-[4px] border border-[#F9F7F2]/15"
               />

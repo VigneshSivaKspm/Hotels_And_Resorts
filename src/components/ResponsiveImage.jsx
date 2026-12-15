@@ -37,7 +37,7 @@ export default function ResponsiveImage({
           role="img"
           aria-label={alt}
         >
-          <span className="eyebrow-label text-[#987443] mb-2">Aurevia Retreats</span>
+          <span className="eyebrow-label text-[#987443] mb-2">LEO Resorts</span>
           <span className="font-editorial text-lg text-[#252B27] max-w-xs">{alt}</span>
         </div>
       )}

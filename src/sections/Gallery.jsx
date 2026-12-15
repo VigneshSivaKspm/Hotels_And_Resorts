@@ -70,9 +70,9 @@ export default function Gallery() {
       <Container wide>
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 sm:mb-16">
           <SectionHeading
-            eyebrow="AUREVIA IN PICTURES"
+            eyebrow="LEO IN PICTURES"
             title="A glimpse of the extraordinary."
-            description="Explore the architecture, landscapes, interiors and experiences that define the Aurevia Retreats concept."
+            description="Explore the architecture, landscapes, interiors and experiences that define the LEO Resorts concept."
           />
           <p className="text-[0.75rem] tracking-[0.08em] uppercase text-[#626B63]">
             Select any photograph to inspect full view

@@ -7,13 +7,13 @@ export default function Hero() {
   return (
     <section
       id="home"
-      aria-label="Aurevia Retreats Hero"
+      aria-label="LEO Resorts Hero"
       className="relative w-full min-h-[590px] sm:min-h-[650px] h-[82svh] sm:h-[90vh] max-h-[960px] flex items-end sm:items-center bg-[#102923] overflow-hidden"
     >
       {/* Full-bleed Architectural Photography (high priority, eager) */}
       <img
         src="/images/hero-resort.webp"
-        alt="Aurevia Retreats luxury hill resort featuring contemporary stone-and-timber architecture and an infinity pool overlooking misty forest hills"
+        alt="LEO Resorts luxury hill resort featuring contemporary stone-and-timber architecture and an infinity pool overlooking misty forest hills"
         loading="eager"
         fetchPriority="high"
         decoding="sync"
@@ -60,7 +60,7 @@ export default function Hero() {
                 Explore Your Stay
               </Button>
               <Button href="#our-story" variant="secondary-light">
-                Discover Aurevia
+                Discover LEO
               </Button>
             </div>
 

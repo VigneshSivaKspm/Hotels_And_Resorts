@@ -6,12 +6,12 @@ import Button from '../components/Button';
 export default function CallToAction() {
   return (
     <section
-      aria-label="Aurevia Retreats closing invitation"
+      aria-label="LEO Resorts closing invitation"
       className="relative w-full min-h-[440px] lg:h-[520px] flex items-center bg-[#102923] overflow-hidden"
     >
       <img
         src="/images/cta-resort.webp"
-        alt="Aurevia Retreats infinity pool overlooking a tranquil mountain valley bathed in golden hour sunlight"
+        alt="LEO Resorts infinity pool overlooking a tranquil mountain valley bathed in golden hour sunlight"
         loading="lazy"
         decoding="async"
         className="absolute inset-0 w-full h-full object-cover object-center"
@@ -45,7 +45,7 @@ export default function CallToAction() {
               Explore Your Stay
             </Button>
             <Button href="#contact" variant="secondary-light">
-              Discover Aurevia
+              Discover LEO
             </Button>
           </div>
 

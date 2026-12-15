@@ -1,8 +1,8 @@
 {
-  "name": "aurevia-retreats",
+  "name": "leo-resorts",
   "private": true,
   "version": "1.0.0",
-  "description": "Aurevia Retreats — Luxury Boutique Hotels & Resorts Showcase by Legendary One Technologies",
+  "description": "LEO Resorts — Luxury Boutique Hotels & Resorts Showcase by Legendary One Technologies",
   "type": "module",
   "scripts": {
     "dev": "node ./node_modules/vite/bin/vite.js",

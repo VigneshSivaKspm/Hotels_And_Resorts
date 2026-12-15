@@ -22,7 +22,7 @@ export default function Header({ activeSection = 'home' }) {
           {/* Brand Logo */}
           <a
             href="#home"
-            aria-label="Aurevia Retreats — Home"
+            aria-label="LEO Resorts — Home"
             className="shrink-0 focus-visible:outline-[#C5A46D]"
           >
             <Logo variant={isScrolled ? 'dark' : 'light'} />

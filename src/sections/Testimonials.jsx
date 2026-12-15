@@ -13,7 +13,7 @@ export default function Testimonials() {
       <Container>
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 sm:mb-18">
           <SectionHeading
-            eyebrow="THE AUREVIA EXPERIENCE"
+            eyebrow="THE LEO EXPERIENCE"
             title="Stories imagined from unforgettable stays."
           />
           <p className="text-[0.8125rem] text-[#626B63] border-l-2 border-[#C5A46D] pl-3.5 max-w-xs">

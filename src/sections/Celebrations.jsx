@@ -19,7 +19,7 @@ export default function Celebrations() {
           <div data-aos="fade-right" className="lg:col-span-7 space-y-5">
             <ResponsiveImage
               src="/images/event-wedding.webp"
-              alt="Elegant outdoor destination wedding setting framed by tropical greenery and floral stone arches at Aurevia Retreats"
+              alt="Elegant outdoor destination wedding setting framed by tropical greenery and floral stone arches at LEO Resorts"
               aspectClass="aspect-[16/9]"
               className="rounded-[4px] border border-[#F9F7F2]/15"
             />
@@ -49,7 +49,7 @@ export default function Celebrations() {
               theme="dark"
               eyebrow="CELEBRATE BEAUTIFULLY"
               title={'Extraordinary settings.\nTimeless memories.'}
-              description="From intimate celebrations to meaningful gatherings, Aurevia imagines extraordinary spaces where every occasion becomes a cherished memory."
+              description="From intimate celebrations to meaningful gatherings, LEO imagines extraordinary spaces where every occasion becomes a cherished memory."
               aos=""
             />
 

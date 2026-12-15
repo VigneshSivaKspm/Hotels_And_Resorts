@@ -34,7 +34,7 @@ export const ACCOMMODATIONS = [
     tariff: '₹24,500 per night',
     tariffNote: 'Illustrative demo tariff',
     image: '/images/room-villa.webp',
-    alt: 'Contemporary tropical luxury villa with a private plunge pool, warm teak wooden deck and lush forest greenery at Aurevia Retreats',
+    alt: 'Contemporary tropical luxury villa with a private plunge pool, warm teak wooden deck and lush forest greenery at LEO Resorts',
     specs: [
       { label: '1,200 sq. ft.', icon: 'Maximize2' },
       { label: '4 Guests', icon: 'UsersRound' },
