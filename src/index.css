@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+@import './styles/typography.css';
+@import './styles/animations.css';
+
+@theme {
+  --color-forest: #183D35;
+  --color-midnight: #102923;
+  --color-gold: #C5A46D;
+  --color-bronze: #987443;
+  --color-ivory: #F7F3EB;
+  --color-sand: #EDE5D8;
+  --color-charcoal: #252B27;
+  --color-olive: #626B63;
+  --color-soft-ivory: #F9F7F2;
+  --color-stone: #D9D2C5;
+}
+
+/* Skip to main content link for keyboard accessibility */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  background-color: #102923;
+  color: #F9F7F2;
+  padding: 12px 20px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid #C5A46D;
+  transition: top 180ms ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+  outline: 2px solid #C5A46D;
+  outline-offset: 2px;
+}
+
+/* Accessible focus ring across interactive elements */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #C5A46D;
+  outline-offset: 3px;
+}
+
+/* Official Legendary One Footer Gradient */
+.legendary-one-gradient {
+  background: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-weight: 700;
+  text-decoration: none;
+}

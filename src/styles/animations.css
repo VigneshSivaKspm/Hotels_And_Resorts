@@ -1,0 +1,133 @@
+/* Refined Motion & Micro-Interactions — Aurevia Retreats */
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* Offset anchored sections so fixed header never overlaps headings */
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+/* Hero subtle entrance animations (progressive, keeps content visible) */
+@keyframes heroImageSettle {
+  from {
+    transform: scale(1.045);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-image {
+  animation: heroImageSettle 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-eyebrow {
+  animation: heroFadeUp 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-title {
+  animation: heroFadeUp 900ms cubic-bezier(0.22, 1, 0.36, 1) 100ms both;
+}
+
+.animate-hero-copy {
+  animation: heroFadeUp 800ms cubic-bezier(0.22, 1, 0.36, 1) 200ms both;
+}
+
+.animate-hero-cta {
+  animation: heroFadeUp 800ms cubic-bezier(0.22, 1, 0.36, 1) 300ms both;
+}
+
+/* Text button animated underline */
+.editorial-underline {
+  position: relative;
+}
+
+.editorial-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0.35);
+  transform-origin: left center;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0.7;
+}
+
+.group:hover .editorial-underline::after,
+.editorial-underline:hover::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* Smooth CSS Grid Accordion */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 340ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.accordion-panel[data-open='true'] {
+  grid-template-rows: 1fr;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+/* Respect user reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-hero-image,
+  .animate-hero-eyebrow,
+  .animate-hero-title,
+  .animate-hero-copy,
+  .animate-hero-cta {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .accordion-panel,
+  .editorial-underline::after,
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Ensure AOS elements never remain invisible on mobile directional overflow */
+@media (max-width: 767px) {
+  [data-aos^='fade-left'],
+  [data-aos^='fade-right'] {
+    transform: translateY(16px);
+  }
+}
